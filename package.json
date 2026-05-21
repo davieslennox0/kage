@@ -1,0 +1,46 @@
+{
+  "name": "@sykeclone/kage-sdk",
+  "version": "1.0.0",
+  "description": "Kage — Onchain Agent Memory Protocol for Sui + Walrus",
+  "type": "module",
+  "main": "dist/kage.js",
+  "types": "dist/kage.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/kage.js",
+      "types": "./dist/kage.d.ts"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build",
+    "demo": "tsx src/demo/alphaloop.ts",
+    "clean": "rm -rf dist"
+  },
+  "keywords": [
+    "sui", "walrus", "agent", "memory", "kage", "onchain", "ai-agents", "web3"
+  ],
+  "author": "sykeclone",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/davieslennox0/kage"
+  },
+  "homepage": "https://kagegraph.duckdns.org",
+  "dependencies": {
+    "@mysten/sui": "^1.14.0",
+    "dotenv": "^16.6.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.12.7",
+    "tsx": "^4.11.0",
+    "typescript": "^5.4.5"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
